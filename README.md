@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 414 ✅  
+- Easy: 415 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 448**
+- **Total: 449**
 
 ---
 
@@ -211,6 +211,7 @@
 | 1331 | [Rank Transform Of An Array](https://leetcode.com/problems/rank-transform-of-an-array) | [Java](1331-rank-transform-of-an-array) | Easy |
 | 1347 | [Minimum Number Of Steps To Make Two Strings Anagram](https://leetcode.com/problems/minimum-number-of-steps-to-make-two-strings-anagram) | [Java](1347-minimum-number-of-steps-to-make-two-strings-anagram) | Medium |
 | 1351 | [Count Negative Numbers In A Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix) | [Java](1351-count-negative-numbers-in-a-sorted-matrix) | Easy |
+| 1356 | [Sort Integers By The Number Of 1 Bits](https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits) | [Java](1356-sort-integers-by-the-number-of-1-bits) | Easy |
 | 1365 | [How Many Numbers Are Smaller Than The Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number) | [Java](1365-how-many-numbers-are-smaller-than-the-current-number) | Easy |
 | 1370 | [Increasing Decreasing String](https://leetcode.com/problems/increasing-decreasing-string) | [Java](1370-increasing-decreasing-string) | Easy |
 | 1374 | [Generate A String With Characters That Have Odd Counts](https://leetcode.com/problems/generate-a-string-with-characters-that-have-odd-counts) | [Java](1374-generate-a-string-with-characters-that-have-odd-counts) | Easy |
@@ -462,23 +463,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
-## Bit Manipulation
-|  |
-| ------- |
-| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
-## Sorting
-|  |
-| ------- |
-| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
-## Counting
-|  |
-| ------- |
-| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
-<!---LeetCode Topics End-->
