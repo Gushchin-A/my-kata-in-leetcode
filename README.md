@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 415 ✅  
+- Easy: 416 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 449**
+- **Total: 450**
 
 ---
 
@@ -237,6 +237,7 @@
 | 1480 | [Running Sum Of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array) | [Java](1480-running-sum-of-1d-array) | Easy |
 | 1505 | [Create Target Array In The Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order) | [Java](1505-create-target-array-in-the-given-order) | Easy |
 | 1512 | [Number Of Good Pairs](https://leetcode.com/problems/number-of-good-pairs) | [Java](1512-number-of-good-pairs) | Easy |
+| 1523 | [Count Odd Numbers In An Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range) | [Java](1523-count-odd-numbers-in-an-interval-range) | Easy |
 | 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string) | [Java](1528-shuffle-string) | Easy |
 | 1534 | [Count Good Triplets](https://leetcode.com/problems/count-good-triplets) | [Java](1534-count-good-triplets) | Easy |
 | 1544 | [Make The String Great](https://leetcode.com/problems/make-the-string-great) | [Java](1544-make-the-string-great) | Easy |
@@ -463,11 +464,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [1523-count-odd-numbers-in-an-interval-range](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
-<!---LeetCode Topics End-->
