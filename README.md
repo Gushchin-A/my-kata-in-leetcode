@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 416 ✅  
+- Easy: 417 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 450**
+- **Total: 451**
 
 ---
 
@@ -207,6 +207,7 @@
 | 1295 | [Find Numbers With Even Number Of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits) | [Java](1295-find-numbers-with-even-number-of-digits) | Easy |
 | 1304 | [Find N Unique Integers Sum Up To Zero](https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero) | [Java](1304-find-n-unique-integers-sum-up-to-zero) | Easy |
 | 1309 | [Decrypt String From Alphabet To Integer Mapping](https://leetcode.com/problems/decrypt-string-from-alphabet-to-integer-mapping) | [Java](1309-decrypt-string-from-alphabet-to-integer-mapping) | Easy |
+| 1317 | [Convert Integer To The Sum Of Two No Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers) | [Java](1317-convert-integer-to-the-sum-of-two-no-zero-integers) | Easy |
 | 1323 | [Maximum 69 Number](https://leetcode.com/problems/maximum-69-number) | [Java](1323-maximum-69-number) | Easy |
 | 1331 | [Rank Transform Of An Array](https://leetcode.com/problems/rank-transform-of-an-array) | [Java](1331-rank-transform-of-an-array) | Easy |
 | 1347 | [Minimum Number Of Steps To Make Two Strings Anagram](https://leetcode.com/problems/minimum-number-of-steps-to-make-two-strings-anagram) | [Java](1347-minimum-number-of-steps-to-make-two-strings-anagram) | Medium |
@@ -464,11 +465,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
-<!---LeetCode Topics End-->
