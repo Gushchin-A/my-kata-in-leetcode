@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 417 ✅  
+- Easy: 418 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 451**
+- **Total: 452**
 
 ---
 
@@ -375,6 +375,7 @@
 | 2824 | [Count Pairs Whose Sum Is Less Than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target) | [Java](2824-count-pairs-whose-sum-is-less-than-target) | Easy |
 | 2828 | [Check If A String Is An Acronym Of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words) | [Java](2828-check-if-a-string-is-an-acronym-of-words) | Easy |
 | 2843 | [Count Symmetric Integers](https://leetcode.com/problems/count-symmetric-integers) | [Java](2843-count-symmetric-integers) | Easy |
+| 2859 | [Sum Of Values At Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits) | [Java](2859-sum-of-values-at-indices-with-k-set-bits) | Easy |
 | 2894 | [Divisible And Non Divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference) | [Java](2894-divisible-and-non-divisible-sums-difference) | Easy |
 | 2913 | [Subarrays Distinct Element Sum Of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i) | [Java](2913-subarrays-distinct-element-sum-of-squares-i) | Easy |
 | 2923 | [Find Champion I](https://leetcode.com/problems/find-champion-i) | [Java](2923-find-champion-i) | Easy |
@@ -465,15 +466,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
-## Bit Manipulation
-|  |
-| ------- |
-| [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
-<!---LeetCode Topics End-->
