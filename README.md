@@ -477,6 +477,7 @@
 ## String
 |  |
 | ------- |
+| [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [2864-maximum-odd-binary-number](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2864-maximum-odd-binary-number) |
 ## Greedy
 |  |
