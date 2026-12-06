@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 420 ✅  
+- Easy: 421 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 454**
+- **Total: 455**
 
 ---
 
@@ -323,6 +323,7 @@
 | 2287 | [Rearrange Characters To Make Target String](https://leetcode.com/problems/rearrange-characters-to-make-target-string) | [Java](2287-rearrange-characters-to-make-target-string) | Easy |
 | 2288 | [Count Operations To Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero) | [Java](2288-count-operations-to-obtain-zero) | Easy |
 | 2292 | [Counting Words With A Given Prefix](https://leetcode.com/problems/counting-words-with-a-given-prefix) | [Java](2292-counting-words-with-a-given-prefix) | Easy |
+| 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii) | [Java](2299-strong-password-checker-ii) | Easy |
 | 2315 | [Count Asterisks](https://leetcode.com/problems/count-asterisks) | [Java](2315-count-asterisks) | Easy |
 | 2325 | [Decode The Message](https://leetcode.com/problems/decode-the-message) | [Java](2325-decode-the-message) | Easy |
 | 2331 | [Evaluate Boolean Binary Tree](https://leetcode.com/problems/evaluate-boolean-binary-tree) | [Java](2331-evaluate-boolean-binary-tree) | Easy |
@@ -468,11 +469,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [2299-strong-password-checker-ii](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2299-strong-password-checker-ii) |
-<!---LeetCode Topics End-->
