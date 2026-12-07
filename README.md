@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 421 ✅  
+- Easy: 422 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 455**
+- **Total: 456**
 
 ---
 
@@ -242,6 +242,7 @@
 | 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string) | [Java](1528-shuffle-string) | Easy |
 | 1534 | [Count Good Triplets](https://leetcode.com/problems/count-good-triplets) | [Java](1534-count-good-triplets) | Easy |
 | 1544 | [Make The String Great](https://leetcode.com/problems/make-the-string-great) | [Java](1544-make-the-string-great) | Easy |
+| 1550 | [Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds) | [Java](1550-three-consecutive-odds) | Easy |
 | 1566 | [Check If A Word Occurs As A Prefix Of Any Word In A Sentence](https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) | [Java](1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) | Easy |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum) | [Java](1572-matrix-diagonal-sum) | Easy |
 | 1582 | [Special Positions In A Binary Matrix](https://leetcode.com/problems/special-positions-in-a-binary-matrix) | [Java](1582-special-positions-in-a-binary-matrix) | Easy |
@@ -469,11 +470,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [1550-three-consecutive-odds](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1550-three-consecutive-odds) |
-<!---LeetCode Topics End-->
