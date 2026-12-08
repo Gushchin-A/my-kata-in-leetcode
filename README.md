@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 422 ✅  
+- Easy: 423 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 456**
+- **Total: 457**
 
 ---
 
@@ -266,6 +266,7 @@
 | 1769 | [Minimum Number Of Operations To Move All Balls To Each Box](https://leetcode.com/problems/minimum-number-of-operations-to-move-all-balls-to-each-box) | [Java](1769-minimum-number-of-operations-to-move-all-balls-to-each-box) | Medium |
 | 1773 | [Count Items Matching A Rule](https://leetcode.com/problems/count-items-matching-a-rule) | [Java](1773-count-items-matching-a-rule) | Easy |
 | 1784 | [Check If Binary String Has At Most One Segment Of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones) | [Java](1784-check-if-binary-string-has-at-most-one-segment-of-ones) | Easy |
+| 1796 | [Second Largest Digit In A String](https://leetcode.com/problems/second-largest-digit-in-a-string) | [Java](1796-second-largest-digit-in-a-string) | Easy |
 | 1812 | [Determine Color Of A Chessboard Square](https://leetcode.com/problems/determine-color-of-a-chessboard-square) | [Java](1812-determine-color-of-a-chessboard-square) | Easy |
 | 1816 | [Truncate Sentence](https://leetcode.com/problems/truncate-sentence) | [Java](1816-truncate-sentence) | Easy |
 | 1827 | [Minimum Operations To Make The Array Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing) | [Java](1827-minimum-operations-to-make-the-array-increasing) | Easy |
@@ -470,15 +471,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [1796-second-largest-digit-in-a-string](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1796-second-largest-digit-in-a-string) |
-## String
-|  |
-| ------- |
-| [1796-second-largest-digit-in-a-string](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1796-second-largest-digit-in-a-string) |
-<!---LeetCode Topics End-->
