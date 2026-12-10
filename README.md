@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 424 ✅  
+- Easy: 425 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 458**
+- **Total: 459**
 
 ---
 
@@ -332,6 +332,7 @@
 | 2331 | [Evaluate Boolean Binary Tree](https://leetcode.com/problems/evaluate-boolean-binary-tree) | [Java](2331-evaluate-boolean-binary-tree) | Easy |
 | 2341 | [Count Prefixes Of A Given String](https://leetcode.com/problems/count-prefixes-of-a-given-string) | [Java](2341-count-prefixes-of-a-given-string) | Easy |
 | 2351 | [First Letter To Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice) | [Java](2351-first-letter-to-appear-twice) | Easy |
+| 2363 | [Merge Similar Items](https://leetcode.com/problems/merge-similar-items) | [Java](2363-merge-similar-items) | Easy |
 | 2367 | [Number Of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets) | [Java](2367-number-of-arithmetic-triplets) | Easy |
 | 2390 | [Removing Stars From A String](https://leetcode.com/problems/removing-stars-from-a-string) | [Java](2390-removing-stars-from-a-string) | Medium |
 | 2391 | [Minimum Amount Of Time To Collect Garbage](https://leetcode.com/problems/minimum-amount-of-time-to-collect-garbage) | [Java](2391-minimum-amount-of-time-to-collect-garbage) | Medium |
@@ -472,23 +473,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2363-merge-similar-items](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2363-merge-similar-items) |
-## Hash Table
-|  |
-| ------- |
-| [2363-merge-similar-items](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2363-merge-similar-items) |
-## Sorting
-|  |
-| ------- |
-| [2363-merge-similar-items](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2363-merge-similar-items) |
-## Ordered Set
-|  |
-| ------- |
-| [2363-merge-similar-items](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2363-merge-similar-items) |
-<!---LeetCode Topics End-->
