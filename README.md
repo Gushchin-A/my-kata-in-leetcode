@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 425 ✅  
+- Easy: 426 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 459**
+- **Total: 460**
 
 ---
 
@@ -149,6 +149,7 @@
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target) | [Java](0744-find-smallest-letter-greater-than-target) | Easy |
 | 747 | [Largest Number At Least Twice Of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others) | [Java](0747-largest-number-at-least-twice-of-others) | Easy |
 | 748 | [Shortest Completing Word](https://leetcode.com/problems/shortest-completing-word) | [Java](0748-shortest-completing-word) | Easy |
+| 762 | [Prime Number Of Set Bits In Binary Representation](https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation) | [Java](0762-prime-number-of-set-bits-in-binary-representation) | Easy |
 | 771 | [Jewels And Stones](https://leetcode.com/problems/jewels-and-stones) | [Java](0771-jewels-and-stones) | Easy |
 | 783 | [Minimum Distance Between Bst Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes) | [Java](0783-minimum-distance-between-bst-nodes) | Easy |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | [Java](0796-rotate-string) | Easy |
@@ -473,19 +474,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
-## Bit Manipulation
-|  |
-| ------- |
-| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
-## Primality Test
-|  |
-| ------- |
-| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
-<!---LeetCode Topics End-->
