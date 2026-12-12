@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 426 ✅  
+- Easy: 427 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 460**
+- **Total: 461**
 
 ---
 
@@ -395,6 +395,7 @@
 | 2974 | [Minimum Number Game](https://leetcode.com/problems/minimum-number-game) | [Java](2974-minimum-number-game) | Easy |
 | 3005 | [Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency) | [Java](3005-count-elements-with-maximum-frequency) | Easy |
 | 3010 | [Divide An Array Into Subarrays With Minimum Cost I](https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-i) | [Java](3010-divide-an-array-into-subarrays-with-minimum-cost-i) | Easy |
+| 3014 | [Minimum Number Of Pushes To Type Word I](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i) | [Java](3014-minimum-number-of-pushes-to-type-word-i) | Easy |
 | 3019 | [Number Of Changing Keys](https://leetcode.com/problems/number-of-changing-keys) | [Java](3019-number-of-changing-keys) | Easy |
 | 3038 | [Maximum Number Of Operations With The Same Score I](https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-i) | [Java](3038-maximum-number-of-operations-with-the-same-score-i) | Easy |
 | 3046 | [Split The Array](https://leetcode.com/problems/split-the-array) | [Java](3046-split-the-array) | Easy |
@@ -474,19 +475,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
-## String
-|  |
-| ------- |
-| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
-## Greedy
-|  |
-| ------- |
-| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
-<!---LeetCode Topics End-->
