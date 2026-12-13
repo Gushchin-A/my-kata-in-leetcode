@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 427 ✅  
+- Easy: 428 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 461**
+- **Total: 462**
 
 ---
 
@@ -402,6 +402,7 @@
 | 3065 | [Minimum Operations To Exceed Threshold Value I](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i) | [Java](3065-minimum-operations-to-exceed-threshold-value-i) | Easy |
 | 3069 | [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i) | [Java](3069-distribute-elements-into-two-arrays-i) | Easy |
 | 3074 | [Apple Redistribution Into Boxes](https://leetcode.com/problems/apple-redistribution-into-boxes) | [Java](3074-apple-redistribution-into-boxes) | Easy |
+| 3090 | [Maximum Length Substring With Two Occurrences](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences) | [Java](3090-maximum-length-substring-with-two-occurrences) | Easy |
 | 3099 | [Harshad Number](https://leetcode.com/problems/harshad-number) | [Java](3099-harshad-number) | Easy |
 | 3110 | [Score Of A String](https://leetcode.com/problems/score-of-a-string) | [Java](3110-score-of-a-string) | Easy |
 | 3120 | [Count The Number Of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i) | [Java](3120-count-the-number-of-special-characters-i) | Easy |
@@ -475,19 +476,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
-## String
-|  |
-| ------- |
-| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
-## Sliding Window
-|  |
-| ------- |
-| [3090-maximum-length-substring-with-two-occurrences](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
-<!---LeetCode Topics End-->
