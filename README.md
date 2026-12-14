@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 428 ✅  
+- Easy: 429 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 462**
+- **Total: 463**
 
 ---
 
@@ -276,6 +276,7 @@
 | 1837 | [Sum Of Digits In Base K](https://leetcode.com/problems/sum-of-digits-in-base-k) | [Java](1837-sum-of-digits-in-base-k) | Easy |
 | 1844 | [Replace All Digits With Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | [Java](1844-replace-all-digits-with-characters) | Easy |
 | 1859 | [Sorting The Sentence](https://leetcode.com/problems/sorting-the-sentence) | [Java](1859-sorting-the-sentence) | Easy |
+| 1876 | [Substrings Of Size Three With Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters) | [Java](1876-substrings-of-size-three-with-distinct-characters) | Easy |
 | 1913 | [Maximum Product Difference Between Two Pairs](https://leetcode.com/problems/maximum-product-difference-between-two-pairs) | [Java](1913-maximum-product-difference-between-two-pairs) | Easy |
 | 1920 | [Build Array From Permutation](https://leetcode.com/problems/build-array-from-permutation) | [Java](1920-build-array-from-permutation) | Easy |
 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples) | [Java](1925-count-square-sum-triples) | Easy |
@@ -476,23 +477,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
-## String
-|  |
-| ------- |
-| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
-## Sliding Window
-|  |
-| ------- |
-| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
-## Counting
-|  |
-| ------- |
-| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
-<!---LeetCode Topics End-->
