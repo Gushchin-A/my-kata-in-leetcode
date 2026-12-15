@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 429 ✅  
+- Easy: 430 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 463**
+- **Total: 464**
 
 ---
 
@@ -263,6 +263,7 @@
 | 1710 | [Maximum Units On A Truck](https://leetcode.com/problems/maximum-units-on-a-truck) | [Java](1710-maximum-units-on-a-truck) | Easy |
 | 1716 | [Calculate Money In Leetcode Bank](https://leetcode.com/problems/calculate-money-in-leetcode-bank) | [Java](1716-calculate-money-in-leetcode-bank) | Easy |
 | 1748 | [Sum Of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements) | [Java](1748-sum-of-unique-elements) | Easy |
+| 1763 | [Longest Nice Substring](https://leetcode.com/problems/longest-nice-substring) | [Java](1763-longest-nice-substring) | Easy |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately) | [Java](1768-merge-strings-alternately) | Easy |
 | 1769 | [Minimum Number Of Operations To Move All Balls To Each Box](https://leetcode.com/problems/minimum-number-of-operations-to-move-all-balls-to-each-box) | [Java](1769-minimum-number-of-operations-to-move-all-balls-to-each-box) | Medium |
 | 1773 | [Count Items Matching A Rule](https://leetcode.com/problems/count-items-matching-a-rule) | [Java](1773-count-items-matching-a-rule) | Easy |
@@ -477,27 +478,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [1763-longest-nice-substring](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1763-longest-nice-substring) |
-## String
-|  |
-| ------- |
-| [1763-longest-nice-substring](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1763-longest-nice-substring) |
-## Divide and Conquer
-|  |
-| ------- |
-| [1763-longest-nice-substring](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1763-longest-nice-substring) |
-## Bit Manipulation
-|  |
-| ------- |
-| [1763-longest-nice-substring](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1763-longest-nice-substring) |
-## Sliding Window
-|  |
-| ------- |
-| [1763-longest-nice-substring](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1763-longest-nice-substring) |
-<!---LeetCode Topics End-->
