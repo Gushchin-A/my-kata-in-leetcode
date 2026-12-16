@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 430 ✅  
+- Easy: 431 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 464**
+- **Total: 465**
 
 ---
 
@@ -298,6 +298,7 @@
 | 2032 | [Two Out Of Three](https://leetcode.com/problems/two-out-of-three) | [Java](2032-two-out-of-three) | Easy |
 | 2037 | [Minimum Number Of Moves To Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone) | [Java](2037-minimum-number-of-moves-to-seat-everyone) | Easy |
 | 2053 | [Kth Distinct String In An Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | [Java](2053-kth-distinct-string-in-an-array) | Easy |
+| 2057 | [Smallest Index With Equal Value](https://leetcode.com/problems/smallest-index-with-equal-value) | [Java](2057-smallest-index-with-equal-value) | Easy |
 | 2062 | [Count Vowel Substrings Of A String](https://leetcode.com/problems/count-vowel-substrings-of-a-string) | [Java](2062-count-vowel-substrings-of-a-string) | Easy |
 | 2073 | [Time Needed To Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets) | [Java](2073-time-needed-to-buy-tickets) | Easy |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array) | [Java](2089-find-target-indices-after-sorting-array) | Easy |
@@ -478,11 +479,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2057-smallest-index-with-equal-value](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2057-smallest-index-with-equal-value) |
-<!---LeetCode Topics End-->
