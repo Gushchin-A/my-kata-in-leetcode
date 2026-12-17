@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 431 ✅  
+- Easy: 432 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 465**
+- **Total: 466**
 
 ---
 
@@ -231,6 +231,7 @@
 | 1431 | [Kids With The Greatest Number Of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies) | [Java](1431-kids-with-the-greatest-number-of-candies) | Easy |
 | 1436 | [Destination City](https://leetcode.com/problems/destination-city) | [Java](1436-destination-city) | Easy |
 | 1444 | [Number Of Steps To Reduce A Number To Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero) | [Java](1444-number-of-steps-to-reduce-a-number-to-zero) | Easy |
+| 1450 | [Number Of Students Doing Homework At A Given Time](https://leetcode.com/problems/number-of-students-doing-homework-at-a-given-time) | [Java](1450-number-of-students-doing-homework-at-a-given-time) | Easy |
 | 1454 | [Remove Palindromic Subsequences](https://leetcode.com/problems/remove-palindromic-subsequences) | [Java](1454-remove-palindromic-subsequences) | Easy |
 | 1460 | [Make Two Arrays Equal By Reversing Subarrays](https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays) | [Java](1460-make-two-arrays-equal-by-reversing-subarrays) | Easy |
 | 1464 | [Maximum Product Of Two Elements In An Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array) | [Java](1464-maximum-product-of-two-elements-in-an-array) | Easy |
@@ -479,11 +480,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
-<!---LeetCode Topics End-->
