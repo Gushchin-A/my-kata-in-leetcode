@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 432 ✅  
+- Easy: 433 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 466**
+- **Total: 467**
 
 ---
 
@@ -336,6 +336,7 @@
 | 2325 | [Decode The Message](https://leetcode.com/problems/decode-the-message) | [Java](2325-decode-the-message) | Easy |
 | 2331 | [Evaluate Boolean Binary Tree](https://leetcode.com/problems/evaluate-boolean-binary-tree) | [Java](2331-evaluate-boolean-binary-tree) | Easy |
 | 2341 | [Count Prefixes Of A Given String](https://leetcode.com/problems/count-prefixes-of-a-given-string) | [Java](2341-count-prefixes-of-a-given-string) | Easy |
+| 2341 | [Maximum Number Of Pairs In Array](https://leetcode.com/problems/maximum-number-of-pairs-in-array) | [Java](2341-maximum-number-of-pairs-in-array) | Easy |
 | 2351 | [First Letter To Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice) | [Java](2351-first-letter-to-appear-twice) | Easy |
 | 2363 | [Merge Similar Items](https://leetcode.com/problems/merge-similar-items) | [Java](2363-merge-similar-items) | Easy |
 | 2367 | [Number Of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets) | [Java](2367-number-of-arithmetic-triplets) | Easy |
@@ -480,19 +481,3 @@
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2341-maximum-number-of-pairs-in-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
-## Hash Table
-|  |
-| ------- |
-| [2341-maximum-number-of-pairs-in-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
-## Counting
-|  |
-| ------- |
-| [2341-maximum-number-of-pairs-in-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
-<!---LeetCode Topics End-->
