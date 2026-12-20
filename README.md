@@ -482,3 +482,27 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
+## Hash Table
+|  |
+| ------- |
+| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
+## Design
+|  |
+| ------- |
+| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
+## Matrix
+|  |
+| ------- |
+| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
+## Simulation
+|  |
+| ------- |
+| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
+<!---LeetCode Topics End-->
