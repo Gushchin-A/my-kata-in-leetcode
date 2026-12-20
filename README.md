@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 434 ✅  
+- Easy: 435 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 468**
+- **Total: 469**
 
 ---
 
@@ -422,6 +422,7 @@
 | 3194 | [Minimum Average Of Smallest And Largest Elements](https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements) | [Java](3194-minimum-average-of-smallest-and-largest-elements) | Easy |
 | 3211 | [Generate Binary Strings Without Adjacent Zeros](https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros) | [Java](3211-generate-binary-strings-without-adjacent-zeros) | Medium |
 | 3232 | [Find If Digit Game Can Be Won](https://leetcode.com/problems/find-if-digit-game-can-be-won) | [Java](3232-find-if-digit-game-can-be-won) | Easy |
+| 3242 | [Design Neighbor Sum Service](https://leetcode.com/problems/design-neighbor-sum-service) | [Java](3242-design-neighbor-sum-service) | Easy |
 | 3258 | [Count Substrings That Satisfy K Constraint I](https://leetcode.com/problems/count-substrings-that-satisfy-k-constraint-i) | [Java](3258-count-substrings-that-satisfy-k-constraint-i) | Easy |
 | 3264 | [Final Array State After K Multiplication Operations I](https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i) | [Java](3264-final-array-state-after-k-multiplication-operations-i) | Easy |
 | 3270 | [Find The Key Of The Numbers](https://leetcode.com/problems/find-the-key-of-the-numbers) | [Java](3270-find-the-key-of-the-numbers) | Easy |
@@ -482,27 +483,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
-## Hash Table
-|  |
-| ------- |
-| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
-## Design
-|  |
-| ------- |
-| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
-## Matrix
-|  |
-| ------- |
-| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
-## Simulation
-|  |
-| ------- |
-| [3242-design-neighbor-sum-service](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3242-design-neighbor-sum-service) |
-<!---LeetCode Topics End-->
