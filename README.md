@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 435 ✅  
+- Easy: 436 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 469**
+- **Total: 470**
 
 ---
 
@@ -361,6 +361,7 @@
 | 2566 | [Maximum Difference By Remapping A Digit](https://leetcode.com/problems/maximum-difference-by-remapping-a-digit) | [Java](2566-maximum-difference-by-remapping-a-digit) | Easy |
 | 2570 | [Merge Two 2d Arrays By Summing Values](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values) | [Java](2570-merge-two-2d-arrays-by-summing-values) | Easy |
 | 2578 | [Split With Minimum Sum](https://leetcode.com/problems/split-with-minimum-sum) | [Java](2578-split-with-minimum-sum) | Easy |
+| 2582 | [Pass The Pillow](https://leetcode.com/problems/pass-the-pillow) | [Java](2582-pass-the-pillow) | Easy |
 | 2610 | [Convert An Array Into A 2d Array With Conditions](https://leetcode.com/problems/convert-an-array-into-a-2d-array-with-conditions) | [Java](2610-convert-an-array-into-a-2d-array-with-conditions) | Medium |
 | 2651 | [Calculate Delayed Arrival Time](https://leetcode.com/problems/calculate-delayed-arrival-time) | [Java](2651-calculate-delayed-arrival-time) | Easy |
 | 2656 | [Maximum Sum With Exactly K Elements](https://leetcode.com/problems/maximum-sum-with-exactly-k-elements) | [Java](2656-maximum-sum-with-exactly-k-elements) | Easy |
@@ -483,15 +484,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [2582-pass-the-pillow](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2582-pass-the-pillow) |
-## Simulation
-|  |
-| ------- |
-| [2582-pass-the-pillow](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2582-pass-the-pillow) |
-<!---LeetCode Topics End-->
