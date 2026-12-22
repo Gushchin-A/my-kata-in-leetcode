@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 436 ✅  
+- Easy: 437 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 470**
+- **Total: 471**
 
 ---
 
@@ -473,6 +473,7 @@
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color) | [Java](3894-traffic-signal-color) | Easy |
 | 3898 | [Find The Degree Of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex) | [Java](3898-find-the-degree-of-each-vertex) | Easy |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i) | [Java](3903-smallest-stable-index-i) | Easy |
+| 3912 | [Valid Elements In An Array](https://leetcode.com/problems/valid-elements-in-an-array) | [Java](3912-valid-elements-in-an-array) | Easy |
 | 3917 | [Count Indices With Opposite Parity](https://leetcode.com/problems/count-indices-with-opposite-parity) | [Java](3917-count-indices-with-opposite-parity) | Easy |
 | 3921 | [Score Validator](https://leetcode.com/problems/score-validator) | [Java](3921-score-validator) | Easy |
 | 3925 | [Concatenate Array With Reverse](https://leetcode.com/problems/concatenate-array-with-reverse) | [Java](3925-concatenate-array-with-reverse) | Easy |
@@ -484,11 +485,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [3912-valid-elements-in-an-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3912-valid-elements-in-an-array) |
-<!---LeetCode Topics End-->
