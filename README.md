@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 437 ✅  
+- Easy: 438 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 471**
+- **Total: 472**
 
 ---
 
@@ -112,6 +112,7 @@
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i) | [Java](0496-next-greater-element-i) | Easy |
 | 500 | [Keyboard Row](https://leetcode.com/problems/keyboard-row) | [Java](0500-keyboard-row) | Easy |
 | 501 | [Find Mode In Binary Search Tree](https://leetcode.com/problems/find-mode-in-binary-search-tree) | [Java](0501-find-mode-in-binary-search-tree) | Easy |
+| 504 | [Base 7](https://leetcode.com/problems/base-7) | [Java](0504-base-7) | Easy |
 | 506 | [Relative Ranks](https://leetcode.com/problems/relative-ranks) | [Java](0506-relative-ranks) | Easy |
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number) | [Java](0507-perfect-number) | Easy |
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital) | [Java](0520-detect-capital) | Easy |
@@ -485,15 +486,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0504-base-7](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/0504-base-7) |
-## String
-|  |
-| ------- |
-| [0504-base-7](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/0504-base-7) |
-<!---LeetCode Topics End-->
