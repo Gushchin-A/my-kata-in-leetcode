@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 438 ✅  
+- Easy: 439 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 472**
+- **Total: 473**
 
 ---
 
@@ -71,6 +71,7 @@
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii) | [Java](0219-contains-duplicate-ii) | Easy |
 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | [Java](0222-count-complete-tree-nodes) | Easy |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree) | [Java](0226-invert-binary-tree) | Easy |
+| 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges) | [Java](0228-summary-ranges) | Easy |
 | 231 | [Power Of Two](https://leetcode.com/problems/power-of-two) | [Java](0231-power-of-two) | Easy |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list) | [Java](0234-palindrome-linked-list) | Easy |
 | 237 | [Delete Node In A Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list) | [Java](0237-delete-node-in-a-linked-list) | Medium |
@@ -486,11 +487,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0228-summary-ranges](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/0228-summary-ranges) |
-<!---LeetCode Topics End-->
