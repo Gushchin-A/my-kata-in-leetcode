@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 439 ✅  
+- Easy: 440 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 473**
+- **Total: 474**
 
 ---
 
@@ -192,6 +192,7 @@
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | [Java](1047-remove-all-adjacent-duplicates-in-string) | Easy |
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker) | [Java](1051-height-checker) | Easy |
 | 1062 | [Partition Array Into Three Parts With Equal Sum](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum) | [Java](1062-partition-array-into-three-parts-with-equal-sum) | Easy |
+| 1071 | [Greatest Common Divisor Of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings) | [Java](1071-greatest-common-divisor-of-strings) | Easy |
 | 1079 | [Letter Tile Possibilities](https://leetcode.com/problems/letter-tile-possibilities) | [Java](1079-letter-tile-possibilities) | Medium |
 | 1089 | [Duplicate Zeros](https://leetcode.com/problems/duplicate-zeros) | [Java](1089-duplicate-zeros) | Easy |
 | 1108 | [Defanging An Ip Address](https://leetcode.com/problems/defanging-an-ip-address) | [Java](1108-defanging-an-ip-address) | Easy |
@@ -487,23 +488,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [1071-greatest-common-divisor-of-strings](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
-## String
-|  |
-| ------- |
-| [1071-greatest-common-divisor-of-strings](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
-## Euclidean Algorithm
-|  |
-| ------- |
-| [1071-greatest-common-divisor-of-strings](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
-## Greatest Common Divisor
-|  |
-| ------- |
-| [1071-greatest-common-divisor-of-strings](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
-<!---LeetCode Topics End-->
