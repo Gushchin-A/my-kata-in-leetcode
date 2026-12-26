@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 440 ✅  
+- Easy: 441 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 474**
+- **Total: 475**
 
 ---
 
@@ -241,6 +241,7 @@
 | 1470 | [Shuffle The Array](https://leetcode.com/problems/shuffle-the-array) | [Java](1470-shuffle-the-array) | Easy |
 | 1475 | [Final Prices With A Special Discount In A Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop) | [Java](1475-final-prices-with-a-special-discount-in-a-shop) | Easy |
 | 1480 | [Running Sum Of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array) | [Java](1480-running-sum-of-1d-array) | Easy |
+| 1486 | [Xor Operation In An Array](https://leetcode.com/problems/xor-operation-in-an-array) | [Java](1486-xor-operation-in-an-array) | Easy |
 | 1505 | [Create Target Array In The Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order) | [Java](1505-create-target-array-in-the-given-order) | Easy |
 | 1512 | [Number Of Good Pairs](https://leetcode.com/problems/number-of-good-pairs) | [Java](1512-number-of-good-pairs) | Easy |
 | 1523 | [Count Odd Numbers In An Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range) | [Java](1523-count-odd-numbers-in-an-interval-range) | Easy |
@@ -488,15 +489,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [1486-xor-operation-in-an-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1486-xor-operation-in-an-array) |
-## Bit Manipulation
-|  |
-| ------- |
-| [1486-xor-operation-in-an-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1486-xor-operation-in-an-array) |
-<!---LeetCode Topics End-->
