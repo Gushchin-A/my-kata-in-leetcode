@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 441 ✅  
+- Easy: 442 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 475**
+- **Total: 476**
 
 ---
 
@@ -455,6 +455,7 @@
 | 3536 | [Maximum Product Of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits) | [Java](3536-maximum-product-of-two-digits) | Easy |
 | 3541 | [Find Most Frequent Vowel And Consonant](https://leetcode.com/problems/find-most-frequent-vowel-and-consonant) | [Java](3541-find-most-frequent-vowel-and-consonant) | Easy |
 | 3550 | [Smallest Index With Digit Sum Equal To Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index) | [Java](3550-smallest-index-with-digit-sum-equal-to-index) | Easy |
+| 3658 | [Gcd Of Odd And Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums) | [Java](3658-gcd-of-odd-and-even-sums) | Easy |
 | 3668 | [Restore Finishing Order](https://leetcode.com/problems/restore-finishing-order) | [Java](3668-restore-finishing-order) | Easy |
 | 3683 | [Earliest Time To Finish One Task](https://leetcode.com/problems/earliest-time-to-finish-one-task) | [Java](3683-earliest-time-to-finish-one-task) | Easy |
 | 3684 | [Maximize Sum Of At Most K Distinct Elements](https://leetcode.com/problems/maximize-sum-of-at-most-k-distinct-elements) | [Java](3684-maximize-sum-of-at-most-k-distinct-elements) | Easy |
@@ -489,20 +490,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [1486-xor-operation-in-an-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1486-xor-operation-in-an-array) |
-| [3658-gcd-of-odd-and-even-sums](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
-## Bit Manipulation
-|  |
-| ------- |
-| [1486-xor-operation-in-an-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1486-xor-operation-in-an-array) |
-## Number Theory
-|  |
-| ------- |
-| [3658-gcd-of-odd-and-even-sums](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
-<!---LeetCode Topics End-->
