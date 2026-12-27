@@ -496,8 +496,13 @@
 |  |
 | ------- |
 | [1486-xor-operation-in-an-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1486-xor-operation-in-an-array) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1486-xor-operation-in-an-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1486-xor-operation-in-an-array) |
+## Number Theory
+|  |
+| ------- |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 <!---LeetCode Topics End-->
