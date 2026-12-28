@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 442 ✅  
+- Easy: 443 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 476**
+- **Total: 477**
 
 ---
 
@@ -267,6 +267,7 @@
 | 1700 | [Number Of Students Unable To Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch) | [Java](1700-number-of-students-unable-to-eat-lunch) | Easy |
 | 1710 | [Maximum Units On A Truck](https://leetcode.com/problems/maximum-units-on-a-truck) | [Java](1710-maximum-units-on-a-truck) | Easy |
 | 1716 | [Calculate Money In Leetcode Bank](https://leetcode.com/problems/calculate-money-in-leetcode-bank) | [Java](1716-calculate-money-in-leetcode-bank) | Easy |
+| 1720 | [Decode Xored Array](https://leetcode.com/problems/decode-xored-array) | [Java](1720-decode-xored-array) | Easy |
 | 1748 | [Sum Of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements) | [Java](1748-sum-of-unique-elements) | Easy |
 | 1763 | [Longest Nice Substring](https://leetcode.com/problems/longest-nice-substring) | [Java](1763-longest-nice-substring) | Easy |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately) | [Java](1768-merge-strings-alternately) | Easy |
@@ -490,15 +491,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [1720-decode-xored-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1720-decode-xored-array) |
-## Bit Manipulation
-|  |
-| ------- |
-| [1720-decode-xored-array](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1720-decode-xored-array) |
-<!---LeetCode Topics End-->
