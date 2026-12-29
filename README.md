@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 443 ✅  
+- Easy: 444 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 477**
+- **Total: 478**
 
 ---
 
@@ -345,6 +345,7 @@
 | 2351 | [First Letter To Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice) | [Java](2351-first-letter-to-appear-twice) | Easy |
 | 2363 | [Merge Similar Items](https://leetcode.com/problems/merge-similar-items) | [Java](2363-merge-similar-items) | Easy |
 | 2367 | [Number Of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets) | [Java](2367-number-of-arithmetic-triplets) | Easy |
+| 2373 | [Largest Local Values In A Matrix](https://leetcode.com/problems/largest-local-values-in-a-matrix) | [Java](2373-largest-local-values-in-a-matrix) | Easy |
 | 2390 | [Removing Stars From A String](https://leetcode.com/problems/removing-stars-from-a-string) | [Java](2390-removing-stars-from-a-string) | Medium |
 | 2391 | [Minimum Amount Of Time To Collect Garbage](https://leetcode.com/problems/minimum-amount-of-time-to-collect-garbage) | [Java](2391-minimum-amount-of-time-to-collect-garbage) | Medium |
 | 2396 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number) | [Java](2396-strictly-palindromic-number) | Medium |
@@ -491,15 +492,3 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2373-largest-local-values-in-a-matrix](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
-## Matrix
-|  |
-| ------- |
-| [2373-largest-local-values-in-a-matrix](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
-<!---LeetCode Topics End-->
