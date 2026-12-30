@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 444 ✅  
+- Easy: 445 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 478**
+- **Total: 479**
 
 ---
 
@@ -492,3 +492,4 @@
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
+| 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score) | [Java](4148-total-character-score) | Easy |
