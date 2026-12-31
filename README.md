@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 445 ✅  
+- Easy: 446 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 479**
+- **Total: 480**
 
 ---
 
@@ -488,20 +488,9 @@
 | 3959 | [Check Good Integer](https://leetcode.com/problems/check-good-integer) | [Java](3959-check-good-integer) | Easy |
 | 3978 | [Unique Middle Element](https://leetcode.com/problems/unique-middle-element) | [Java](3978-unique-middle-element) | Easy |
 | 3982 | [Sum Of Integers With Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range) | [Java](3982-sum-of-integers-with-maximum-digit-range) | Easy |
+| 3996 | [Even Number Of Knight Moves](https://leetcode.com/problems/even-number-of-knight-moves) | [Java](3996-even-number-of-knight-moves) | Easy |
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | [Java](4000-largest-integer-with-given-digit-sum) | Easy |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | [Java](4020-elevator-requests-i) | Easy |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
 | 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score) | [Java](4148-total-character-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [3996-even-number-of-knight-moves](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3996-even-number-of-knight-moves) |
-## Math
-|  |
-| ------- |
-| [3996-even-number-of-knight-moves](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/3996-even-number-of-knight-moves) |
-<!---LeetCode Topics End-->
