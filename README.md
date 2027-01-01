@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 446 ✅  
+- Easy: 447 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 480**
+- **Total: 481**
 
 ---
 
@@ -283,6 +283,7 @@
 | 1837 | [Sum Of Digits In Base K](https://leetcode.com/problems/sum-of-digits-in-base-k) | [Java](1837-sum-of-digits-in-base-k) | Easy |
 | 1844 | [Replace All Digits With Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | [Java](1844-replace-all-digits-with-characters) | Easy |
 | 1859 | [Sorting The Sentence](https://leetcode.com/problems/sorting-the-sentence) | [Java](1859-sorting-the-sentence) | Easy |
+| 1863 | [Sum Of All Subset Xor Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals) | [Java](1863-sum-of-all-subset-xor-totals) | Easy |
 | 1876 | [Substrings Of Size Three With Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters) | [Java](1876-substrings-of-size-three-with-distinct-characters) | Easy |
 | 1913 | [Maximum Product Difference Between Two Pairs](https://leetcode.com/problems/maximum-product-difference-between-two-pairs) | [Java](1913-maximum-product-difference-between-two-pairs) | Easy |
 | 1920 | [Build Array From Permutation](https://leetcode.com/problems/build-array-from-permutation) | [Java](1920-build-array-from-permutation) | Easy |
@@ -494,31 +495,3 @@
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
 | 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score) | [Java](4148-total-character-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
-## Math
-|  |
-| ------- |
-| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
-## Backtracking
-|  |
-| ------- |
-| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
-## Bit Manipulation
-|  |
-| ------- |
-| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
-## Combinatorics
-|  |
-| ------- |
-| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
-## Enumeration
-|  |
-| ------- |
-| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
-<!---LeetCode Topics End-->
