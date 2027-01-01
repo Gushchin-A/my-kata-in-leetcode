@@ -494,3 +494,31 @@
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
 | 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score) | [Java](4148-total-character-score) | Easy |
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Math
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Backtracking
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Enumeration
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
+<!---LeetCode Topics End-->
