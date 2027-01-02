@@ -3,10 +3,10 @@
 
 #### 📊 Progress
 
-- Easy: 447 ✅  
+- Easy: 448 ✅  
 - Medium: 34 ⚡  
 - Hard: 0 🔥  
-- **Total: 481**
+- **Total: 482**
 
 ---
 
@@ -109,6 +109,7 @@
 | 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance) | [Java](0461-hamming-distance) | Easy |
 | 463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter) | [Java](0463-island-perimeter) | Easy |
 | 476 | [Number Complement](https://leetcode.com/problems/number-complement) | [Java](0476-number-complement) | Easy |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) | [Java](0485-max-consecutive-ones) | Easy |
 | 495 | [Teemo Attacking](https://leetcode.com/problems/teemo-attacking) | [Java](0495-teemo-attacking) | Easy |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i) | [Java](0496-next-greater-element-i) | Easy |
 | 500 | [Keyboard Row](https://leetcode.com/problems/keyboard-row) | [Java](0500-keyboard-row) | Easy |
@@ -495,11 +496,3 @@
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
 | 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score) | [Java](4148-total-character-score) | Easy |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0485-max-consecutive-ones](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/0485-max-consecutive-ones) |
-<!---LeetCode Topics End-->
