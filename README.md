@@ -495,3 +495,11 @@
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | [Java](4092-binary-digit-score) | Easy |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i) | [Java](4111-count-consistent-subarrays-i) | Easy |
 | 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score) | [Java](4148-total-character-score) | Easy |
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0485-max-consecutive-ones](https://github.com/Gushchin-A/my-kata-in-leetcode/tree/master/0485-max-consecutive-ones) |
+<!---LeetCode Topics End-->
